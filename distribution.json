@@ -1,0 +1,591 @@
+{
+  "version": "1.0.0",
+  "rss": "",
+  "servers": [
+    {
+      "id": "lumenia",
+      "name": "루메니아",
+      "description": "루메니아 마인크래프트 서버",
+      "icon": "https://raw.githubusercontent.com/llipp9983/lumenia-launcher-files/main/icon.png",
+      "version": "1.0.0",
+      "address": "localhost:25565",
+      "minecraftVersion": "1.21.11",
+      "mainServer": true,
+      "autoconnect": false,
+      "javaOptions": {
+        "supported": ">=21",
+        "suggestedMajor": 21
+      },
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.20.1",
+          "name": "Fabric Loader 0.20.1",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1988880,
+            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+            "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+          },
+          "subModules": [
+            {
+              "id": "fabric-loader-0.20.1-1.21.11",
+              "name": "Fabric Version Manifest",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2925,
+                "MD5": "f31dcb5c618abb1fb6737364b19d998b",
+                "url": "https://meta.fabricmc.net/v2/versions/loader/1.21.11/0.20.1/profile/json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "asm",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "asm-analysis",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "asm-commons",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "asm-tree",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "asm-util",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "url": "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "name": "sponge-mixin",
+              "type": "Library",
+              "artifact": {
+                "size": 1551593,
+                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.21.11",
+              "name": "intermediary",
+              "type": "Library",
+              "artifact": {
+                "size": 797685,
+                "MD5": "54a87ea75e373bc39b2d36df201231ea",
+                "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.21.11/intermediary-1.21.11.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lumenia.mods:DP-Cosmetic-Client-2.7.1:mods-v1@jar",
+          "name": "DP-Cosmetic-Client-2.7.1",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 773114,
+            "MD5": "f3697eca6e369592d5e417d0c0083d66",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-Cosmetic-Client-2.7.1.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-CustomBlock-Client-1.2.0:mods-v1@jar",
+          "name": "DP-CustomBlock-Client-1.2.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 597802,
+            "MD5": "78ba5da4e8c296dd8329488548271735",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-CustomBlock-Client-1.2.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-CustomHotbar-Client-1.0.0:mods-v1@jar",
+          "name": "DP-CustomHotbar-Client-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 134490,
+            "MD5": "020004dfa8747165ed53c84a3d2fddc5",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-CustomHotbar-Client-1.0.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-CustomItem-Client-3.1.0:mods-v1@jar",
+          "name": "DP-CustomItem-Client-3.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 356448,
+            "MD5": "9ae50191a7422ff11de37c926a5c21fa",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-CustomItem-Client-3.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-CustomPets-Client-1.1.0:mods-v1@jar",
+          "name": "DP-CustomPets-Client-1.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 336981,
+            "MD5": "c4ea7486d32610a2f44295c1c83d915d",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-CustomPets-Client-1.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-DirectTrade-Mod-1.0.0:mods-v1@jar",
+          "name": "DP-DirectTrade-Mod-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 61894,
+            "MD5": "49aded8d0c2654f657d17457de6557d7",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-DirectTrade-Mod-1.0.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-Emoji-Client-0.2.0:mods-v1@jar",
+          "name": "DP-Emoji-Client-0.2.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 245784,
+            "MD5": "eebdbdcdad9b9a38a0652f542e3f67bb",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-Emoji-Client-0.2.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-HUDChat-Client-1.3.0:mods-v1@jar",
+          "name": "DP-HUDChat-Client-1.3.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 281991,
+            "MD5": "c6ba618112c4ffab5d0f7da233673707",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HUDChat-Client-1.3.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-HUDGacha-Client-1.1.0:mods-v1@jar",
+          "name": "DP-HUDGacha-Client-1.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 480469,
+            "MD5": "05e37a1580247c1b699dbf7e53c16819",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HUDGacha-Client-1.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-HUDItemEditor-Client-1.1.0:mods-v1@jar",
+          "name": "DP-HUDItemEditor-Client-1.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 346020,
+            "MD5": "bc7b69f21f18e475bba19f5aae707329",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HUDItemEditor-Client-1.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-HUDMarket-Client-1.1.0:mods-v1@jar",
+          "name": "DP-HUDMarket-Client-1.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 257402,
+            "MD5": "d55251ab732c4ee696b8f7e71b7ee0e3",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HUDMarket-Client-1.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-HUDMenu-Client-1.1.0:mods-v1@jar",
+          "name": "DP-HUDMenu-Client-1.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 252993,
+            "MD5": "9794c3ad568ac9cea79a973f478d3d27",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HUDMenu-Client-1.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-HudShop-Client-1.1.0:mods-v1@jar",
+          "name": "DP-HudShop-Client-1.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 288774,
+            "MD5": "f3e35ee475e44d3a4503f0b9c155513f",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HudShop-Client-1.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-HudTrade-Client-1.1.0:mods-v1@jar",
+          "name": "DP-HudTrade-Client-1.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 288421,
+            "MD5": "369b921a12e2057009b08d7d4a76b6e3",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HudTrade-Client-1.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-MobBook-Client-1.1.0:mods-v1@jar",
+          "name": "DP-MobBook-Client-1.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 55592,
+            "MD5": "f59a1778a168ed495b9e1779200c5608",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-MobBook-Client-1.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-NamePlate-Client-0.2.0:mods-v1@jar",
+          "name": "DP-NamePlate-Client-0.2.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 330489,
+            "MD5": "f1b8f8c6d20b2c99644c9d23f9c9ac95",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-NamePlate-Client-0.2.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-Paint-Client-2.1.0:mods-v1@jar",
+          "name": "DP-Paint-Client-2.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 123192,
+            "MD5": "2d1acac3de6bb608a509c32e9842aa18",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-Paint-Client-2.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-SFXEditor-Client-1.5.0:mods-v1@jar",
+          "name": "DP-SFXEditor-Client-1.5.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 1366347,
+            "MD5": "8600e1a7149d28d71706a1fe82e287b6",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-SFXEditor-Client-1.5.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-Screen-Client-2.0.0:mods-v1@jar",
+          "name": "DP-Screen-Client-2.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 2470782,
+            "MD5": "73b28d91e31ad81755e1dbaea7f112fa",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-Screen-Client-2.0.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-SimpleCamera-Client-1.1.0:mods-v1@jar",
+          "name": "DP-SimpleCamera-Client-1.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 96638,
+            "MD5": "08d4332a19546268ffa6ecc7b0f92d74",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-SimpleCamera-Client-1.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-VFXEditor-Client-1.7.0:mods-v1@jar",
+          "name": "DP-VFXEditor-Client-1.7.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 342075,
+            "MD5": "3ea2966efe1841bbd518c853daf6b2b6",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-VFXEditor-Client-1.7.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DP-WorldSound-Client-2.1.0:mods-v1@jar",
+          "name": "DP-WorldSound-Client-2.1.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 410262,
+            "MD5": "ed870e7941911f8a4ebfbe97d19f520d",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-WorldSound-Client-2.1.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:DPP-ModCore-2.35.0:mods-v1@jar",
+          "name": "DPP-ModCore-2.35.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 16051697,
+            "MD5": "b4b576b685ec12cc7b73459979eee49f",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DPP-ModCore-2.35.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric:mods-v1@jar",
+          "name": "ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 598009,
+            "MD5": "625e3619f1bd646b203b17717db2200a",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:ImmediatelyFast-Fabric-1.14.3-1.21.11:mods-v1@jar",
+          "name": "ImmediatelyFast-Fabric-1.14.3+1.21.11",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 302709,
+            "MD5": "ab71dca7ff5846458ff0dfadd4dcb873",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/ImmediatelyFast-Fabric-1.14.3%2B1.21.11.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:MouseTweaks-fabric-mc1.21.11-2.30:mods-v1@jar",
+          "name": "MouseTweaks-fabric-mc1.21.11-2.30",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 75618,
+            "MD5": "44f747eddb6318544459f02bfbebf752",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/MouseTweaks-fabric-mc1.21.11-2.30.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:SmoothBoot-1.21.11-1.0.0:mods-v1@jar",
+          "name": "SmoothBoot+1.21.11-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 38504,
+            "MD5": "8c72314f465951b416bbd2e2143b2720",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/SmoothBoot%2B1.21.11-1.0.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:fabric-api-0.141.6-1.21.11:mods-v1@jar",
+          "name": "fabric-api-0.141.6+1.21.11",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 2426039,
+            "MD5": "d16a96ba9b0797054a012cfb1f5fd6a8",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/fabric-api-0.141.6%2B1.21.11.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:iris-fabric-1.10.8-mc1.21.11:mods-v1@jar",
+          "name": "iris-fabric-1.10.8+mc1.21.11",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 2807718,
+            "MD5": "ecb9537a4d3ad512c602b36e32399baa",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/iris-fabric-1.10.8%2Bmc1.21.11.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:journeymap-fabric-1.21.11-6.0.0:mods-v1@jar",
+          "name": "journeymap-fabric-1.21.11-6.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 4193594,
+            "MD5": "12674a4335e7374dee92139991aba90a",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/journeymap-fabric-1.21.11-6.0.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:obe-1.21.11-1.1.52:mods-v1@jar",
+          "name": "obe+1.21.11-1.1.52",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 207866,
+            "MD5": "ec1bdb1111f2043ca1268748b24e51c6",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/obe%2B1.21.11-1.1.52.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:packforge-fabric-1.4.1-beta.1-mc1.21.11:mods-v1@jar",
+          "name": "packforge-fabric-1.4.1-beta.1-mc1.21.11",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 401319,
+            "MD5": "aa0f34ce00c109cf2481227b0f835ed2",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/packforge-fabric-1.4.1-beta.1-mc1.21.11.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:rrlsFabric-5.1.15-mc.1.21.11:mods-v1@jar",
+          "name": "rrlsFabric-5.1.15+mc.1.21.11",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 198379,
+            "MD5": "b0f1caaca547f9c35925246641e21ddd",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/rrlsFabric-5.1.15%2Bmc.1.21.11.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:sodium-fabric-0.8.14-mc1.21.11:mods-v1@jar",
+          "name": "sodium-fabric-0.8.14+mc1.21.11",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 1909150,
+            "MD5": "f2422b7d7a0635b6594a661717965fb3",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/sodium-fabric-0.8.14%2Bmc1.21.11.jar"
+          }
+        }
+      ]
+    }
+  ]
+}
