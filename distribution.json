@@ -5,7 +5,7 @@
     {
       "id": "lumenia",
       "name": "루메니아",
-      "description": "루메니아 마인크래프트 서버",
+      "description": "차원 사이, 빛이 머무는 마을",
       "icon": "https://raw.githubusercontent.com/llipp9983/lumenia-launcher-files/main/icon.png",
       "version": "1.0.0",
       "address": "localhost:25565",
