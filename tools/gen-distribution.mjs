@@ -86,7 +86,7 @@ const distribution = {
             minecraftVersion: MC,
             mainServer: true,
             autoconnect: false,
-            javaOptions: { supported: '>=21', suggestedMajor: 21 },
+            javaOptions: { supported: '>=25', suggestedMajor: 25 },
             modules: [loaderModule, ...mods]
         }
     ]
