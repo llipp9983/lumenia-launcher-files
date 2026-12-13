@@ -166,8 +166,8 @@
           }
         },
         {
-          "id": "lumenia.mods:DP-CustomPets-Client-1.1.0:mods-v1@jar",
-          "name": "DP-CustomPets-Client-1.1.0",
+          "id": "lumenia.mods:DP-CustomPets-Client-1.1.0-lumenia1:mods-v1@jar",
+          "name": "DP-CustomPets-Client-1.1.0-lumenia1",
           "type": "FabricMod",
           "required": {
             "value": true,
@@ -175,8 +175,8 @@
           },
           "artifact": {
             "size": 336981,
-            "MD5": "c4ea7486d32610a2f44295c1c83d915d",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-CustomPets-Client-1.1.0.jar"
+            "MD5": "606aa03e07521960bd77f18c9cc54b6d",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-CustomPets-Client-1.1.0-lumenia1.jar"
           }
         },
         {
