@@ -613,6 +613,20 @@
             "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/lumenia-default-options.txt",
             "path": "config/yosbr/options.txt"
           }
+        },
+        {
+          "id": "lumenia.mods:LumeniaHudChatSuggestFont-1.0.0:mods-v1@jar",
+          "name": "LumeniaHudChatSuggestFont-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 2607,
+            "MD5": "600f165f054c881bf1b4d0111c3dc178",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaHudChatSuggestFont-1.0.0.jar"
+          }
         }
       ]
     }
