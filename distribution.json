@@ -669,6 +669,20 @@
             "MD5": "6fbd2dc52e2728829c2fe2c6d8a25283",
             "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/lazy-language-loader-0.3.9.jar"
           }
+        },
+        {
+          "id": "lumenia.mods:LumeniaChat-1.0.0:mods-v1@jar",
+          "name": "LumeniaChat-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 22983,
+            "MD5": "f1e74534a2a2fb0659e8af06c7353092",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaChat-1.0.0.jar"
+          }
         }
       ]
     }
