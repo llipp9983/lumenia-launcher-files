@@ -627,6 +627,48 @@
             "MD5": "600f165f054c881bf1b4d0111c3dc178",
             "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaHudChatSuggestFont-1.0.0.jar"
           }
+        },
+        {
+          "id": "lumenia.mods:FastPackLoad-fabric-1.21-1.2.0:mods-v1@jar",
+          "name": "FastPackLoad-fabric-1.21-1.2.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 158503,
+            "MD5": "7105f0143643413951a8115c5a74ed3a",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/FastPackLoad-fabric-1.21-1.2.0.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:ferritecore-8.2.0-fabric:mods-v1@jar",
+          "name": "ferritecore-8.2.0-fabric",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 80138,
+            "MD5": "3b5c6f5fe571ce945303fc37d5f4c15c",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/ferritecore-8.2.0-fabric.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:lazy-language-loader-0.3.9:mods-v1@jar",
+          "name": "lazy-language-loader-0.3.9",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 24855,
+            "MD5": "6fbd2dc52e2728829c2fe2c6d8a25283",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/lazy-language-loader-0.3.9.jar"
+          }
         }
       ]
     }
