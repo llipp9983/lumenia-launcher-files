@@ -584,6 +584,35 @@
             "MD5": "f2422b7d7a0635b6594a661717965fb3",
             "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/sodium-fabric-0.8.14%2Bmc1.21.11.jar"
           }
+        },
+        {
+          "id": "lumenia.mods:yosbr-0.1.2:mods-v1@jar",
+          "name": "yosbr-0.1.2",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 17373,
+            "MD5": "9fcce225f25b6fd17921c87ff1c720f1",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/yosbr-0.1.2.jar"
+          }
+        },
+        {
+          "id": "lumenia.files:default-options:1",
+          "name": "루메니아 기본 설정 (처음 설치 때만 적용)",
+          "type": "File",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 175,
+            "MD5": "a148a51d6fa1c77c426b0b765b709439",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/lumenia-default-options.txt",
+            "path": "config/yosbr/options.txt"
+          }
         }
       ]
     }
