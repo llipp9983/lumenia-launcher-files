@@ -671,8 +671,8 @@
           }
         },
         {
-          "id": "lumenia.mods:LumeniaChat-1.4.0:mods-v1@jar",
-          "name": "LumeniaChat-1.4.0",
+          "id": "lumenia.mods:LumeniaChat-1.4.1:mods-v1@jar",
+          "name": "LumeniaChat-1.4.1",
           "type": "FabricMod",
           "required": {
             "value": true,
@@ -680,22 +680,22 @@
           },
           "artifact": {
             "size": 2429608,
-            "MD5": "1f695bc8a889b72d25b37d810327e8f8",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaChat-1.4.0.jar"
+            "MD5": "1b545fc543f36a79edb7d4199b25e1bf",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaChat-1.4.1.jar"
           }
         },
         {
-          "id": "lumenia.mods:LumeniaPlateHide-1.0.0:mods-v1@jar",
-          "name": "LumeniaPlateHide-1.0.0",
+          "id": "lumenia.mods:LumeniaPlateHide-1.0.1:mods-v1@jar",
+          "name": "LumeniaPlateHide-1.0.1",
           "type": "FabricMod",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "size": 2906,
-            "MD5": "414ca3793fc3787d7fe9aec5decce305",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaPlateHide-1.0.0.jar"
+            "size": 3758,
+            "MD5": "059e74a10f242064c13b190d0211f2f9",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaPlateHide-1.0.1.jar"
           }
         }
       ]
