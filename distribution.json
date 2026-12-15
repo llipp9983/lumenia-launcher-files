@@ -713,17 +713,17 @@
           }
         },
         {
-          "id": "lumenia.mods:LumeniaDefaults-1.0.0:mods-v1@jar",
-          "name": "LumeniaDefaults-1.0.0",
+          "id": "lumenia.mods:LumeniaDefaults-1.1.0:mods-v1@jar",
+          "name": "LumeniaDefaults-1.1.0",
           "type": "FabricMod",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "size": 3152,
-            "MD5": "0fb10493cbf58eeb518e88fe587f8771",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaDefaults-1.0.0.jar"
+            "size": 7636,
+            "MD5": "0a7388eef4c96828d0029a04974c0d83",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaDefaults-1.1.0.jar"
           }
         }
       ]
