@@ -697,6 +697,20 @@
             "MD5": "059e74a10f242064c13b190d0211f2f9",
             "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaPlateHide-1.0.1.jar"
           }
+        },
+        {
+          "id": "lumenia.mods:voicechat-fabric-1.21.11-2.6.28:mods-v1@jar",
+          "name": "voicechat-fabric-1.21.11-2.6.28",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 5609608,
+            "MD5": "282034e35ae18b781cd07098b15b765f",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/voicechat-fabric-1.21.11-2.6.28.jar"
+          }
         }
       ]
     }
