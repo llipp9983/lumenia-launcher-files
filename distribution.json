@@ -711,6 +711,20 @@
             "MD5": "282034e35ae18b781cd07098b15b765f",
             "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/voicechat-fabric-1.21.11-2.6.28.jar"
           }
+        },
+        {
+          "id": "lumenia.mods:LumeniaDefaults-1.0.0:mods-v1@jar",
+          "name": "LumeniaDefaults-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 3152,
+            "MD5": "0fb10493cbf58eeb518e88fe587f8771",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaDefaults-1.0.0.jar"
+          }
         }
       ]
     }
