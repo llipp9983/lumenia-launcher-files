@@ -8,10 +8,10 @@
       "description": "차원 사이, 빛이 머무는 마을",
       "icon": "https://raw.githubusercontent.com/llipp9983/lumenia-launcher-files/main/icon.png",
       "version": "1.0.0",
-      "address": "localhost:25565",
+      "address": "saeumvillage.site:25565",
       "minecraftVersion": "1.21.11",
       "mainServer": true,
-      "autoconnect": false,
+      "autoconnect": true,
       "javaOptions": {
         "supported": ">=25",
         "suggestedMajor": 25
