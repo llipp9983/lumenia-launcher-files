@@ -615,7 +615,7 @@
           }
         },
         {
-          "id": "lumenia.files:rrls-config:1",
+          "id": "lumenia.files:rrls-config:2",
           "name": "리소스팩 로딩 화면 설정 (서버 접속 시 튕김 방지)",
           "type": "File",
           "required": {
@@ -623,9 +623,9 @@
             "def": true
           },
           "artifact": {
-            "size": 969,
-            "MD5": "b6e523361a11d5f0aa8ac135339f3c3b",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/lumenia-rrls.toml",
+            "size": 967,
+            "MD5": "d11b076112194dedb79ff51e8898aa4e",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/lumenia-rrls-2.toml",
             "path": "config/rrls.toml"
           }
         },
