@@ -671,17 +671,17 @@
           }
         },
         {
-          "id": "lumenia.mods:LumeniaChat-1.4.3:mods-v1@jar",
-          "name": "LumeniaChat-1.4.3",
+          "id": "lumenia.mods:LumeniaChat-1.4.4:mods-v1@jar",
+          "name": "LumeniaChat-1.4.4",
           "type": "FabricMod",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "size": 2429125,
-            "MD5": "aad71d6a6516f52b86b9c5d690cd9ce0",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaChat-1.4.3.jar"
+            "size": 2429113,
+            "MD5": "67323bac0198aae4766f1fd86ca09b86",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaChat-1.4.4.jar"
           }
         },
         {
