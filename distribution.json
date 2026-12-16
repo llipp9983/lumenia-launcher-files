@@ -278,17 +278,17 @@
           }
         },
         {
-          "id": "lumenia.mods:DP-HudShop-Client-1.1.0:mods-v1@jar",
-          "name": "DP-HudShop-Client-1.1.0",
+          "id": "lumenia.mods:DP-HudShop-Client-1.1.0-lumenia1:mods-v1@jar",
+          "name": "DP-HudShop-Client-1.1.0-lumenia1",
           "type": "FabricMod",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "size": 288774,
-            "MD5": "f3e35ee475e44d3a4503f0b9c155513f",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HudShop-Client-1.1.0.jar"
+            "size": 288765,
+            "MD5": "23ec0763d86a1135f9d74e14173ac760",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HudShop-Client-1.1.0-lumenia1.jar"
           }
         },
         {
