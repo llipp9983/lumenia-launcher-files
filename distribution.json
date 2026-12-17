@@ -700,17 +700,17 @@
           }
         },
         {
-          "id": "lumenia.mods:LumeniaSelfTag-1.0.0:mods-v1@jar",
-          "name": "LumeniaSelfTag-1.0.0",
+          "id": "lumenia.mods:LumeniaSelfTag-1.0.1:mods-v1@jar",
+          "name": "LumeniaSelfTag-1.0.1",
           "type": "FabricMod",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "size": 6105,
-            "MD5": "ddc2d5284400802a9983581966d9c0e1",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaSelfTag-1.0.0.jar"
+            "size": 6950,
+            "MD5": "4f86d3b319620878a6e4bace1274ff69",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaSelfTag-1.0.1.jar"
           }
         },
         {
