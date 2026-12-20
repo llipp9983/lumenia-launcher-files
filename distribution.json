@@ -754,6 +754,90 @@
             "MD5": "0a7388eef4c96828d0029a04974c0d83",
             "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaDefaults-1.1.0.jar"
           }
+        },
+        {
+          "id": "lumenia.mods:CreativeCore_FABRIC_v2.14.11_mc1.21.11:mods-v1@jar",
+          "name": "CreativeCore_FABRIC_v2.14.11_mc1.21.11",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 1392373,
+            "MD5": "371a86b3ab457ab58f03b80492d36d13",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/CreativeCore_FABRIC_v2.14.11_mc1.21.11.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:AmbientSounds_FABRIC_v6.3.5_mc1.21.11:mods-v1@jar",
+          "name": "AmbientSounds_FABRIC_v6.3.5_mc1.21.11",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 84821614,
+            "MD5": "74e1d8065ebe800761812329cf1398ef",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/AmbientSounds_FABRIC_v6.3.5_mc1.21.11.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:sound-physics-remastered-fabric-1.21.11-1.5.5:mods-v1@jar",
+          "name": "sound-physics-remastered-fabric-1.21.11-1.5.5",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 207613,
+            "MD5": "0b5f074583362291580ec9d000288bba",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/sound-physics-remastered-fabric-1.21.11-1.5.5.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:PresenceFootsteps-1.12.4-1.21.11:mods-v1@jar",
+          "name": "PresenceFootsteps-1.12.4+1.21.11",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 5757598,
+            "MD5": "371199f4d69f279aa0bb017b78987351",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/PresenceFootsteps-1.12.4%2B1.21.11.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:coolrain-1.4.0-1.21.11:mods-v1@jar",
+          "name": "coolrain-1.4.0-1.21.11",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 4135939,
+            "MD5": "51627880fb2eccd953cdf70f6b9ff2a2",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/coolrain-1.4.0-1.21.11.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:rsls-1.1.18:mods-v1@jar",
+          "name": "rsls-1.1.18",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 60124,
+            "MD5": "dd513411e3b789f4bb1370033154ab9e",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/rsls-1.1.18.jar"
+          }
         }
       ]
     }
