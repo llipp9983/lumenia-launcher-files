@@ -742,6 +742,20 @@
           }
         },
         {
+          "id": "lumenia.mods:talking-heads-1.2.0-1.21.11-fabric:mods-v1@jar",
+          "name": "talking-heads-1.2.0+1.21.11+fabric",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 341201,
+            "MD5": "56073de9b5ab4fd9f5b73cfb27826413",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/talking-heads-1.2.0-1.21.11-fabric.jar"
+          }
+        },
+        {
           "id": "lumenia.mods:LumeniaDefaults-1.2.0:mods-v1@jar",
           "name": "LumeniaDefaults-1.2.0",
           "type": "FabricMod",
