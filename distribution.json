@@ -770,6 +770,20 @@
           }
         },
         {
+          "id": "lumenia.mods:LumeniaPhotoSave-1.0.0:mods-v1@jar",
+          "name": "LumeniaPhotoSave-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 4020,
+            "MD5": "baef6736ae845830312f3ddaffff4c01",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaPhotoSave-1.0.0.jar"
+          }
+        },
+        {
           "id": "lumenia.mods:CreativeCore_FABRIC_v2.14.11_mc1.21.11:mods-v1@jar",
           "name": "CreativeCore_FABRIC_v2.14.11_mc1.21.11",
           "type": "FabricMod",
