@@ -742,6 +742,20 @@
           }
         },
         {
+          "id": "lumenia.mods:LumeniaVoiceTcp-Client-1.0.0:mods-v1@jar",
+          "name": "LumeniaVoiceTcp-Client-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 8753,
+            "MD5": "8cda0ffb2c7b4566c5ce093c96e31c34",
+            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaVoiceTcp-Client-1.0.0.jar"
+          }
+        },
+        {
           "id": "lumenia.mods:talking-heads-1.2.0-1.21.11-fabric:mods-v1@jar",
           "name": "talking-heads-1.2.0+1.21.11+fabric",
           "type": "FabricMod",
