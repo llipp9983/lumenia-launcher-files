@@ -6,7 +6,7 @@
       "id": "lumenia",
       "name": "루메니아",
       "description": "차원 사이, 빛이 머무는 마을",
-      "icon": "https://raw.githubusercontent.com/llipp9983/lumenia-launcher-files/main/icon.png",
+      "icon": "https://res.saeumvillage.site/launcher/icon.png",
       "version": "1.0.0",
       "address": "saeumvillage.site:25565",
       "minecraftVersion": "1.21.11",
@@ -14,7 +14,8 @@
       "autoconnect": true,
       "javaOptions": {
         "supported": ">=25",
-        "suggestedMajor": 25
+        "suggestedMajor": 25,
+        "distribution": "CORRETTO"
       },
       "modules": [
         {
@@ -120,7 +121,7 @@
           "artifact": {
             "size": 773114,
             "MD5": "f3697eca6e369592d5e417d0c0083d66",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-Cosmetic-Client-2.7.1.jar"
+            "url": "https://res.saeumvillage.site/mods/f3697eca6e369592d5e417d0c0083d66/DP-Cosmetic-Client-2.7.1.jar"
           }
         },
         {
@@ -134,7 +135,7 @@
           "artifact": {
             "size": 597802,
             "MD5": "78ba5da4e8c296dd8329488548271735",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-CustomBlock-Client-1.2.0.jar"
+            "url": "https://res.saeumvillage.site/mods/78ba5da4e8c296dd8329488548271735/DP-CustomBlock-Client-1.2.0.jar"
           }
         },
         {
@@ -148,7 +149,7 @@
           "artifact": {
             "size": 134490,
             "MD5": "020004dfa8747165ed53c84a3d2fddc5",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-CustomHotbar-Client-1.0.0.jar"
+            "url": "https://res.saeumvillage.site/mods/020004dfa8747165ed53c84a3d2fddc5/DP-CustomHotbar-Client-1.0.0.jar"
           }
         },
         {
@@ -162,7 +163,7 @@
           "artifact": {
             "size": 356448,
             "MD5": "9ae50191a7422ff11de37c926a5c21fa",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-CustomItem-Client-3.1.0.jar"
+            "url": "https://res.saeumvillage.site/mods/9ae50191a7422ff11de37c926a5c21fa/DP-CustomItem-Client-3.1.0.jar"
           }
         },
         {
@@ -176,7 +177,7 @@
           "artifact": {
             "size": 336981,
             "MD5": "606aa03e07521960bd77f18c9cc54b6d",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-CustomPets-Client-1.1.0-lumenia1.jar"
+            "url": "https://res.saeumvillage.site/mods/606aa03e07521960bd77f18c9cc54b6d/DP-CustomPets-Client-1.1.0-lumenia1.jar"
           }
         },
         {
@@ -190,7 +191,7 @@
           "artifact": {
             "size": 61894,
             "MD5": "49aded8d0c2654f657d17457de6557d7",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-DirectTrade-Mod-1.0.0.jar"
+            "url": "https://res.saeumvillage.site/mods/49aded8d0c2654f657d17457de6557d7/DP-DirectTrade-Mod-1.0.0.jar"
           }
         },
         {
@@ -204,7 +205,7 @@
           "artifact": {
             "size": 245784,
             "MD5": "eebdbdcdad9b9a38a0652f542e3f67bb",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-Emoji-Client-0.2.0.jar"
+            "url": "https://res.saeumvillage.site/mods/eebdbdcdad9b9a38a0652f542e3f67bb/DP-Emoji-Client-0.2.0.jar"
           }
         },
         {
@@ -218,7 +219,7 @@
           "artifact": {
             "size": 280289,
             "MD5": "096f9b7cb8046290601c7dfde94bd3d8",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HUDChat-Client-1.3.0.jar"
+            "url": "https://res.saeumvillage.site/mods/096f9b7cb8046290601c7dfde94bd3d8/DP-HUDChat-Client-1.3.0.jar"
           }
         },
         {
@@ -232,7 +233,7 @@
           "artifact": {
             "size": 480469,
             "MD5": "05e37a1580247c1b699dbf7e53c16819",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HUDGacha-Client-1.1.0.jar"
+            "url": "https://res.saeumvillage.site/mods/05e37a1580247c1b699dbf7e53c16819/DP-HUDGacha-Client-1.1.0.jar"
           }
         },
         {
@@ -246,7 +247,7 @@
           "artifact": {
             "size": 346020,
             "MD5": "bc7b69f21f18e475bba19f5aae707329",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HUDItemEditor-Client-1.1.0.jar"
+            "url": "https://res.saeumvillage.site/mods/bc7b69f21f18e475bba19f5aae707329/DP-HUDItemEditor-Client-1.1.0.jar"
           }
         },
         {
@@ -260,7 +261,7 @@
           "artifact": {
             "size": 257402,
             "MD5": "d55251ab732c4ee696b8f7e71b7ee0e3",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HUDMarket-Client-1.1.0.jar"
+            "url": "https://res.saeumvillage.site/mods/d55251ab732c4ee696b8f7e71b7ee0e3/DP-HUDMarket-Client-1.1.0.jar"
           }
         },
         {
@@ -274,7 +275,7 @@
           "artifact": {
             "size": 252993,
             "MD5": "9794c3ad568ac9cea79a973f478d3d27",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HUDMenu-Client-1.1.0.jar"
+            "url": "https://res.saeumvillage.site/mods/9794c3ad568ac9cea79a973f478d3d27/DP-HUDMenu-Client-1.1.0.jar"
           }
         },
         {
@@ -288,7 +289,7 @@
           "artifact": {
             "size": 288773,
             "MD5": "9b35386a39ace2d579d2bf0abfc0054f",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HudShop-Client-1.1.0-lumenia2.jar"
+            "url": "https://res.saeumvillage.site/mods/9b35386a39ace2d579d2bf0abfc0054f/DP-HudShop-Client-1.1.0-lumenia2.jar"
           }
         },
         {
@@ -302,7 +303,7 @@
           "artifact": {
             "size": 288421,
             "MD5": "369b921a12e2057009b08d7d4a76b6e3",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-HudTrade-Client-1.1.0.jar"
+            "url": "https://res.saeumvillage.site/mods/369b921a12e2057009b08d7d4a76b6e3/DP-HudTrade-Client-1.1.0.jar"
           }
         },
         {
@@ -316,7 +317,7 @@
           "artifact": {
             "size": 55592,
             "MD5": "f59a1778a168ed495b9e1779200c5608",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-MobBook-Client-1.1.0.jar"
+            "url": "https://res.saeumvillage.site/mods/f59a1778a168ed495b9e1779200c5608/DP-MobBook-Client-1.1.0.jar"
           }
         },
         {
@@ -330,7 +331,7 @@
           "artifact": {
             "size": 330489,
             "MD5": "f1b8f8c6d20b2c99644c9d23f9c9ac95",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-NamePlate-Client-0.2.0.jar"
+            "url": "https://res.saeumvillage.site/mods/f1b8f8c6d20b2c99644c9d23f9c9ac95/DP-NamePlate-Client-0.2.0.jar"
           }
         },
         {
@@ -344,7 +345,7 @@
           "artifact": {
             "size": 123192,
             "MD5": "2d1acac3de6bb608a509c32e9842aa18",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-Paint-Client-2.1.0.jar"
+            "url": "https://res.saeumvillage.site/mods/2d1acac3de6bb608a509c32e9842aa18/DP-Paint-Client-2.1.0.jar"
           }
         },
         {
@@ -358,7 +359,7 @@
           "artifact": {
             "size": 1366347,
             "MD5": "8600e1a7149d28d71706a1fe82e287b6",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-SFXEditor-Client-1.5.0.jar"
+            "url": "https://res.saeumvillage.site/mods/8600e1a7149d28d71706a1fe82e287b6/DP-SFXEditor-Client-1.5.0.jar"
           }
         },
         {
@@ -372,7 +373,7 @@
           "artifact": {
             "size": 2470782,
             "MD5": "73b28d91e31ad81755e1dbaea7f112fa",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-Screen-Client-2.0.0.jar"
+            "url": "https://res.saeumvillage.site/mods/73b28d91e31ad81755e1dbaea7f112fa/DP-Screen-Client-2.0.0.jar"
           }
         },
         {
@@ -386,7 +387,7 @@
           "artifact": {
             "size": 96638,
             "MD5": "08d4332a19546268ffa6ecc7b0f92d74",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-SimpleCamera-Client-1.1.0.jar"
+            "url": "https://res.saeumvillage.site/mods/08d4332a19546268ffa6ecc7b0f92d74/DP-SimpleCamera-Client-1.1.0.jar"
           }
         },
         {
@@ -400,7 +401,7 @@
           "artifact": {
             "size": 342075,
             "MD5": "3ea2966efe1841bbd518c853daf6b2b6",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-VFXEditor-Client-1.7.0.jar"
+            "url": "https://res.saeumvillage.site/mods/3ea2966efe1841bbd518c853daf6b2b6/DP-VFXEditor-Client-1.7.0.jar"
           }
         },
         {
@@ -414,7 +415,7 @@
           "artifact": {
             "size": 410262,
             "MD5": "ed870e7941911f8a4ebfbe97d19f520d",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DP-WorldSound-Client-2.1.0.jar"
+            "url": "https://res.saeumvillage.site/mods/ed870e7941911f8a4ebfbe97d19f520d/DP-WorldSound-Client-2.1.0.jar"
           }
         },
         {
@@ -428,7 +429,7 @@
           "artifact": {
             "size": 16051697,
             "MD5": "b4b576b685ec12cc7b73459979eee49f",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/DPP-ModCore-2.35.0.jar"
+            "url": "https://res.saeumvillage.site/mods/b4b576b685ec12cc7b73459979eee49f/DPP-ModCore-2.35.0.jar"
           }
         },
         {
@@ -442,7 +443,7 @@
           "artifact": {
             "size": 598009,
             "MD5": "625e3619f1bd646b203b17717db2200a",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar"
+            "url": "https://res.saeumvillage.site/mods/625e3619f1bd646b203b17717db2200a/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar"
           }
         },
         {
@@ -456,7 +457,7 @@
           "artifact": {
             "size": 302709,
             "MD5": "ab71dca7ff5846458ff0dfadd4dcb873",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/ImmediatelyFast-Fabric-1.14.3%2B1.21.11.jar"
+            "url": "https://res.saeumvillage.site/mods/ab71dca7ff5846458ff0dfadd4dcb873/ImmediatelyFast-Fabric-1.14.3%2B1.21.11.jar"
           }
         },
         {
@@ -470,7 +471,7 @@
           "artifact": {
             "size": 75618,
             "MD5": "44f747eddb6318544459f02bfbebf752",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/MouseTweaks-fabric-mc1.21.11-2.30.jar"
+            "url": "https://res.saeumvillage.site/mods/44f747eddb6318544459f02bfbebf752/MouseTweaks-fabric-mc1.21.11-2.30.jar"
           }
         },
         {
@@ -484,7 +485,7 @@
           "artifact": {
             "size": 38504,
             "MD5": "8c72314f465951b416bbd2e2143b2720",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/SmoothBoot%2B1.21.11-1.0.0.jar"
+            "url": "https://res.saeumvillage.site/mods/8c72314f465951b416bbd2e2143b2720/SmoothBoot%2B1.21.11-1.0.0.jar"
           }
         },
         {
@@ -498,7 +499,7 @@
           "artifact": {
             "size": 2426039,
             "MD5": "d16a96ba9b0797054a012cfb1f5fd6a8",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/fabric-api-0.141.6%2B1.21.11.jar"
+            "url": "https://res.saeumvillage.site/mods/d16a96ba9b0797054a012cfb1f5fd6a8/fabric-api-0.141.6%2B1.21.11.jar"
           }
         },
         {
@@ -512,7 +513,7 @@
           "artifact": {
             "size": 2807718,
             "MD5": "ecb9537a4d3ad512c602b36e32399baa",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/iris-fabric-1.10.8%2Bmc1.21.11.jar"
+            "url": "https://res.saeumvillage.site/mods/ecb9537a4d3ad512c602b36e32399baa/iris-fabric-1.10.8%2Bmc1.21.11.jar"
           }
         },
         {
@@ -526,7 +527,7 @@
           "artifact": {
             "size": 4193594,
             "MD5": "12674a4335e7374dee92139991aba90a",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/journeymap-fabric-1.21.11-6.0.0.jar"
+            "url": "https://res.saeumvillage.site/mods/12674a4335e7374dee92139991aba90a/journeymap-fabric-1.21.11-6.0.0.jar"
           }
         },
         {
@@ -540,7 +541,7 @@
           "artifact": {
             "size": 207866,
             "MD5": "ec1bdb1111f2043ca1268748b24e51c6",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/obe%2B1.21.11-1.1.52.jar"
+            "url": "https://res.saeumvillage.site/mods/ec1bdb1111f2043ca1268748b24e51c6/obe%2B1.21.11-1.1.52.jar"
           }
         },
         {
@@ -554,7 +555,7 @@
           "artifact": {
             "size": 401319,
             "MD5": "aa0f34ce00c109cf2481227b0f835ed2",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/packforge-fabric-1.4.1-beta.1-mc1.21.11.jar"
+            "url": "https://res.saeumvillage.site/mods/aa0f34ce00c109cf2481227b0f835ed2/packforge-fabric-1.4.1-beta.1-mc1.21.11.jar"
           }
         },
         {
@@ -568,7 +569,7 @@
           "artifact": {
             "size": 198379,
             "MD5": "b0f1caaca547f9c35925246641e21ddd",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/rrlsFabric-5.1.15%2Bmc.1.21.11.jar"
+            "url": "https://res.saeumvillage.site/mods/b0f1caaca547f9c35925246641e21ddd/rrlsFabric-5.1.15%2Bmc.1.21.11.jar"
           }
         },
         {
@@ -582,7 +583,7 @@
           "artifact": {
             "size": 1909150,
             "MD5": "f2422b7d7a0635b6594a661717965fb3",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/sodium-fabric-0.8.14%2Bmc1.21.11.jar"
+            "url": "https://res.saeumvillage.site/mods/f2422b7d7a0635b6594a661717965fb3/sodium-fabric-0.8.14%2Bmc1.21.11.jar"
           }
         },
         {
@@ -596,7 +597,7 @@
           "artifact": {
             "size": 17373,
             "MD5": "9fcce225f25b6fd17921c87ff1c720f1",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/yosbr-0.1.2.jar"
+            "url": "https://res.saeumvillage.site/mods/9fcce225f25b6fd17921c87ff1c720f1/yosbr-0.1.2.jar"
           }
         },
         {
@@ -610,7 +611,7 @@
           "artifact": {
             "size": 175,
             "MD5": "a148a51d6fa1c77c426b0b765b709439",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/lumenia-default-options.txt",
+            "url": "https://res.saeumvillage.site/mods/a148a51d6fa1c77c426b0b765b709439/lumenia-default-options.txt",
             "path": "config/yosbr/options.txt"
           }
         },
@@ -625,7 +626,7 @@
           "artifact": {
             "size": 967,
             "MD5": "d11b076112194dedb79ff51e8898aa4e",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/lumenia-rrls-2.toml",
+            "url": "https://res.saeumvillage.site/mods/d11b076112194dedb79ff51e8898aa4e/lumenia-rrls-2.toml",
             "path": "config/rrls.toml"
           }
         },
@@ -640,7 +641,7 @@
           "artifact": {
             "size": 6650,
             "MD5": "568293b79d6c298607e6c165343e6b40",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaHudChatTweaks-1.1.0.jar"
+            "url": "https://res.saeumvillage.site/mods/568293b79d6c298607e6c165343e6b40/LumeniaHudChatTweaks-1.1.0.jar"
           }
         },
         {
@@ -654,7 +655,7 @@
           "artifact": {
             "size": 158503,
             "MD5": "7105f0143643413951a8115c5a74ed3a",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/FastPackLoad-fabric-1.21-1.2.0.jar"
+            "url": "https://res.saeumvillage.site/mods/7105f0143643413951a8115c5a74ed3a/FastPackLoad-fabric-1.21-1.2.0.jar"
           }
         },
         {
@@ -668,7 +669,7 @@
           "artifact": {
             "size": 80138,
             "MD5": "3b5c6f5fe571ce945303fc37d5f4c15c",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/ferritecore-8.2.0-fabric.jar"
+            "url": "https://res.saeumvillage.site/mods/3b5c6f5fe571ce945303fc37d5f4c15c/ferritecore-8.2.0-fabric.jar"
           }
         },
         {
@@ -682,7 +683,7 @@
           "artifact": {
             "size": 24855,
             "MD5": "6fbd2dc52e2728829c2fe2c6d8a25283",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/lazy-language-loader-0.3.9.jar"
+            "url": "https://res.saeumvillage.site/mods/6fbd2dc52e2728829c2fe2c6d8a25283/lazy-language-loader-0.3.9.jar"
           }
         },
         {
@@ -696,7 +697,7 @@
           "artifact": {
             "size": 2433111,
             "MD5": "dfb1797a0b057f52f325e9bdf822af86",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaChat-1.4.7.jar"
+            "url": "https://res.saeumvillage.site/mods/dfb1797a0b057f52f325e9bdf822af86/LumeniaChat-1.4.7.jar"
           }
         },
         {
@@ -710,7 +711,7 @@
           "artifact": {
             "size": 6950,
             "MD5": "4f86d3b319620878a6e4bace1274ff69",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaSelfTag-1.0.1.jar"
+            "url": "https://res.saeumvillage.site/mods/4f86d3b319620878a6e4bace1274ff69/LumeniaSelfTag-1.0.1.jar"
           }
         },
         {
@@ -724,7 +725,7 @@
           "artifact": {
             "size": 3758,
             "MD5": "059e74a10f242064c13b190d0211f2f9",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaPlateHide-1.0.1.jar"
+            "url": "https://res.saeumvillage.site/mods/059e74a10f242064c13b190d0211f2f9/LumeniaPlateHide-1.0.1.jar"
           }
         },
         {
@@ -738,7 +739,7 @@
           "artifact": {
             "size": 5609608,
             "MD5": "282034e35ae18b781cd07098b15b765f",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/voicechat-fabric-1.21.11-2.6.28.jar"
+            "url": "https://res.saeumvillage.site/mods/282034e35ae18b781cd07098b15b765f/voicechat-fabric-1.21.11-2.6.28.jar"
           }
         },
         {
@@ -752,7 +753,7 @@
           "artifact": {
             "size": 8753,
             "MD5": "8cda0ffb2c7b4566c5ce093c96e31c34",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaVoiceTcp-Client-1.0.0.jar"
+            "url": "https://res.saeumvillage.site/mods/8cda0ffb2c7b4566c5ce093c96e31c34/LumeniaVoiceTcp-Client-1.0.0.jar"
           }
         },
         {
@@ -766,7 +767,7 @@
           "artifact": {
             "size": 341201,
             "MD5": "56073de9b5ab4fd9f5b73cfb27826413",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/talking-heads-1.2.0-1.21.11-fabric.jar"
+            "url": "https://res.saeumvillage.site/mods/56073de9b5ab4fd9f5b73cfb27826413/talking-heads-1.2.0-1.21.11-fabric.jar"
           }
         },
         {
@@ -780,7 +781,7 @@
           "artifact": {
             "size": 9456,
             "MD5": "34c60cab2607308eb1fa6e44089a812e",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaDefaults-1.2.0.jar"
+            "url": "https://res.saeumvillage.site/mods/34c60cab2607308eb1fa6e44089a812e/LumeniaDefaults-1.2.0.jar"
           }
         },
         {
@@ -794,7 +795,7 @@
           "artifact": {
             "size": 4020,
             "MD5": "baef6736ae845830312f3ddaffff4c01",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/LumeniaPhotoSave-1.0.0.jar"
+            "url": "https://res.saeumvillage.site/mods/baef6736ae845830312f3ddaffff4c01/LumeniaPhotoSave-1.0.0.jar"
           }
         },
         {
@@ -808,7 +809,7 @@
           "artifact": {
             "size": 1392373,
             "MD5": "371a86b3ab457ab58f03b80492d36d13",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/CreativeCore_FABRIC_v2.14.11_mc1.21.11.jar"
+            "url": "https://res.saeumvillage.site/mods/371a86b3ab457ab58f03b80492d36d13/CreativeCore_FABRIC_v2.14.11_mc1.21.11.jar"
           }
         },
         {
@@ -822,7 +823,7 @@
           "artifact": {
             "size": 84821614,
             "MD5": "74e1d8065ebe800761812329cf1398ef",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/AmbientSounds_FABRIC_v6.3.5_mc1.21.11.jar"
+            "url": "https://res.saeumvillage.site/mods/74e1d8065ebe800761812329cf1398ef/AmbientSounds_FABRIC_v6.3.5_mc1.21.11.jar"
           }
         },
         {
@@ -836,7 +837,7 @@
           "artifact": {
             "size": 207613,
             "MD5": "0b5f074583362291580ec9d000288bba",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/sound-physics-remastered-fabric-1.21.11-1.5.5.jar"
+            "url": "https://res.saeumvillage.site/mods/0b5f074583362291580ec9d000288bba/sound-physics-remastered-fabric-1.21.11-1.5.5.jar"
           }
         },
         {
@@ -850,7 +851,7 @@
           "artifact": {
             "size": 5757598,
             "MD5": "371199f4d69f279aa0bb017b78987351",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/PresenceFootsteps-1.12.4%2B1.21.11.jar"
+            "url": "https://res.saeumvillage.site/mods/371199f4d69f279aa0bb017b78987351/PresenceFootsteps-1.12.4%2B1.21.11.jar"
           }
         },
         {
@@ -864,7 +865,7 @@
           "artifact": {
             "size": 4135939,
             "MD5": "51627880fb2eccd953cdf70f6b9ff2a2",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/coolrain-1.4.0-1.21.11.jar"
+            "url": "https://res.saeumvillage.site/mods/51627880fb2eccd953cdf70f6b9ff2a2/coolrain-1.4.0-1.21.11.jar"
           }
         },
         {
@@ -878,10 +879,25 @@
           "artifact": {
             "size": 60124,
             "MD5": "dd513411e3b789f4bb1370033154ab9e",
-            "url": "https://github.com/llipp9983/lumenia-launcher-files/releases/download/mods-v1/rsls-1.1.18.jar"
+            "url": "https://res.saeumvillage.site/mods/dd513411e3b789f4bb1370033154ab9e/rsls-1.1.18.jar"
+          }
+        },
+        {
+          "id": "lumenia.mods:LumeniaPreload-Client-1.0.0:mods-v1@jar",
+          "name": "LumeniaPreload-Client-1.0.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 7978,
+            "MD5": "a398ec3d99c3a2441806b4626f9d808b",
+            "url": "https://res.saeumvillage.site/LumeniaPreload-Client-1.0.0.jar"
           }
         }
-      ]
+      ],
+      "preload": "https://res.saeumvillage.site/main/manifest.json"
     }
   ]
 }
